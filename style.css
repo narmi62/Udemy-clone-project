@@ -16,8 +16,8 @@ body {
     border-bottom: solid black 1px;
     gap: 10px;
     align-items: center;
-    position:sticky;
-    top:0;
+    position: sticky;
+    top: 0;
     background-color: white;
     z-index: 1;
 
@@ -42,7 +42,7 @@ body {
     width: 100%;
     font-size: 16px;
     background-color: transparent;
-    
+
 }
 
 .navbar__s2 input:focus {
@@ -55,30 +55,36 @@ body {
     align-items: center;
 }
 
+.navbar__s4 {
+    display: none;
+}
+
+
+
+
 /* My learning popup*/
 
-.mylearning
-{
-    position:relative;
-    cursor:pointer;
+.mylearning {
+    position: relative;
+    cursor: pointer;
 }
 
-.mylearning:hover .mylearning__popup
-{
-  display: block;
+.mylearning:hover .mylearning__popup {
+    display: block;
 }
- .mylearning__popup
- {
-   position:absolute;
-   background:white;
-   border:solid black 1px;
-   width:100px;
-   top:150%;
-   padding:20px;
-   right:0;
-   display:none;
 
- }
+.mylearning__popup {
+    position: absolute;
+    background: white;
+    border: solid black 1px;
+    width: 100px;
+    top: 150%;
+    padding: 20px;
+    right: 0;
+    display: none;
+
+}
+
 .categories {
     display: flex;
     justify-content: space-around;
@@ -93,74 +99,71 @@ body {
     border-radius: 30px;
     padding: 10px;
     cursor: pointer;
-     border:solid #A435F0 1px;
+    border: solid #A435F0 1px;
 }
 
-.categories p:hover{
+.categories p:hover {
     transition: 1s;
-    background-color:transparent;
-    color:purple;
-    border:solid #A435F0 1px;
+    background-color: transparent;
+    color: purple;
+    border: solid #A435F0 1px;
 }
 
 .sale-image img {
     width: 100%;
-   
-     position: relative;
+
+    position: relative;
 }
-.sale-image__offer
-{
-   
-    width:35%;
-    border:solid black 2px;
+
+.sale-image__offer {
+
+    width: 35%;
+    border: solid black 2px;
     background-color: azure;
-     position: absolute;
-    padding:1%;
-   
+    position: absolute;
+    padding: 1%;
+
     bottom: 10%;
-    left:5%;
-    animation-name:zoom;
-    animation-duration:2s;
-    opacity:0;
+    left: 5%;
+    animation-name: zoom;
+    animation-duration: 2s;
+    opacity: 0;
     animation-fill-mode: forwards;
 }
 
 @keyframes zoom {
 
-0%
-{
-    transform:scale(0);
-    opacity: 0;
-}
-100%
-{
-    transform:scale(1);
-    opacity:1;
-}
-    
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
 }
 
 .recommended {
-    padding-top:10px;
-    padding-left:10px;
-    padding-right:10px;
-    
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+
 }
 
 
 .recommended__container {
-   margin-top:10px;
+    margin-top: 10px;
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
+    gap: 15px;
 }
 
 .course-card {
-    width: 300px;
-    margin-top:10px;
-    margin-left:10px;
-    margin-right:10px;
-    
+    flex-grow: 1;
+    flex-basis: 20%;
+
 }
 
 .course-card img {
@@ -204,7 +207,8 @@ body {
     flex-wrap: wrap;
     justify-content: space-between;
     margin-top: 10px;
-    margin-bottom:20px;
+    margin-bottom: 20px;
+    gap: 15px;
 
 
 }
@@ -229,10 +233,40 @@ body {
     margin: 20px;
 }
 
-.footer__two {
+course .footer__two {
     display: flex;
     margin: 20px;
     justify-content: space-between;
     align-items: center;
 
+}
+
+/* Media Queries*/
+
+@media screen and (max-width:800px) {
+
+    body {
+        font-size: 10px;
+    }
+
+}
+
+@media screen and (max-width:600px) {
+
+    .course-card {
+        flex-basis: 40%;
+    }
+
+    .categories {
+        display: none;
+    }
+
+    .navbar__s2,
+    .navbar__s3 {
+        display: none;
+    }
+
+    .navbar__s4 {
+        display: block;
+    }
 }
